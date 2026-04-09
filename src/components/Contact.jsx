@@ -68,8 +68,8 @@ export default function Contact() {
                   <div className="flex items-center justify-center w-12 h-12 bg-[#121820] border border-slate-700/80 rounded-sm shrink-0 transition-colors group-hover:border-cyan-400/60 shadow-sm">
                     <item.icon className="w-[18px] h-[18px] text-cyan-400" />
                   </div>
-                  <div className="flex items-center justify-center flex-1 h-12 bg-[#121820] border border-slate-700/80 rounded-sm transition-colors group-hover:border-cyan-400/60 shadow-sm">
-                    <span className="text-sm font-semibold text-cyan-400 text-center tracking-wide">{item.text}</span>
+                  <div className="flex items-center justify-center flex-1 h-12 px-2 bg-[#121820] border border-slate-700/80 rounded-sm transition-colors group-hover:border-cyan-400/60 shadow-sm min-w-0">
+                    <span className="text-[12px] sm:text-sm font-semibold text-cyan-400 text-center tracking-wide truncate">{item.text}</span>
                   </div>
                 </Wrapper>
               );

@@ -53,7 +53,7 @@ export default function About() {
   return (
     <MotionSection
       id="about"
-      className="scroll-mt-24"
+      className="scroll-mt-24 overflow-hidden"
       initial="hidden"
       whileInView="visible"
       viewport={{ once: true, amount: 0.25 }}

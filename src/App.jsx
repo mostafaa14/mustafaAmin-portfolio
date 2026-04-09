@@ -28,16 +28,18 @@ export default function App() {
   }, []);
 
   return (
-    <div className="min-h-screen bg-slate-950 text-slate-100">
+    <div className="relative flex flex-col min-h-screen overflow-x-hidden bg-slate-950 text-slate-100">
       {isLoading && <LoadingScreen />}
       <Navbar items={NAV_ITEMS} activeSection={activeSection} />
-      <main className="mx-auto flex w-full max-w-6xl flex-col gap-24 px-6 pb-14 pt-28 md:px-10">
-        <Hero />
-        <About />
-        <TechnicalSkills />
-        <Projects />
-        <Contact />
-      </main>
+      <div className="w-full overflow-hidden">
+        <main className="mx-auto flex w-full max-w-6xl flex-col gap-24 px-6 pb-14 pt-28 md:px-10">
+          <Hero />
+          <About />
+          <TechnicalSkills />
+          <Projects />
+          <Contact />
+        </main>
+      </div>
       <Footer />
       <BackToTopButton />
     </div>

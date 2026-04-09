@@ -41,7 +41,7 @@ export default function Hero() {
   return (
     <MotionSection
       id="home"
-      className="relative min-h-[70vh] scroll-mt-24"
+      className="relative overflow-hidden min-h-[70vh] scroll-mt-24"
       initial="hidden"
       whileInView="visible"
       viewport={{ once: true, amount: 0.25 }}
@@ -74,7 +74,7 @@ export default function Hero() {
           </MotionP>
           <MotionDiv variants={itemInView} className="mt-10 flex flex-wrap items-center gap-3">
             <MotionA
-              href="/Mustafa-Amin-CV.pdf"
+              href="/Mustafa Amin Cv.pdf"
               download
               className="inline-flex items-center justify-center gap-2 rounded-full bg-cyan-300 px-5 py-2.5 text-sm font-semibold text-slate-900 transition-colors duration-300 hover:bg-cyan-200"
               whileHover={{ y: -3, scale: 1.03 }}
@@ -109,7 +109,7 @@ export default function Hero() {
           <MotionDiv
             whileHover={{ scale: 1.03, rotate: -0.5 }}
             transition={{ type: "spring", stiffness: 220, damping: 18 }}
-            className="relative h-80 w-80 overflow-hidden rounded-3xl border border-cyan-300/30 bg-slate-900 p-2 shadow-[0_20px_45px_rgba(34,211,238,0.22)] md:h-96 md:w-96"
+            className="relative h-72 w-72 sm:h-80 sm:w-80 md:h-96 md:w-96 overflow-hidden rounded-3xl border border-cyan-300/30 bg-slate-900 p-2 shadow-[0_20px_45px_rgba(34,211,238,0.22)]"
           >
             <img
               src={aminImage}

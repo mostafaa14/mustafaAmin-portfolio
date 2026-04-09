@@ -10,15 +10,15 @@ export default function Footer() {
 
   return (
     <footer className="py-8 mt-10">
-      <div className="mx-auto flex w-full max-w-5xl items-center justify-between px-6 md:px-10">
+      <div className="mx-auto flex w-full max-w-5xl flex-col md:flex-row items-center justify-between gap-5 px-6 md:px-10">
         
         {/* Left Side: Logo/Name */}
-        <div className="text-base font-semibold tracking-[0.2em] text-cyan-300 md:text-lg">
+        <div className="text-base font-semibold tracking-[0.2em] text-cyan-300 md:text-lg text-center md:text-left">
           Mustafa Amin
         </div>
 
         {/* Right Side: Social Icons */}
-        <div className="flex items-center gap-3">
+        <div className="flex items-center gap-2 sm:gap-3 flex-wrap justify-center">
           {socials.map((social) => (
             <a
               key={social.id}
